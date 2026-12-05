@@ -1365,3 +1365,6 @@ Both glass themes use translucent panels, toolbars, menus and controls. Floating
 
 
 Choose Light Glass or Dark Glass in Appearance → App theme for the Glassy UI reference palette, rounded glass controls, recessed fields, floating capsule headers, and thin scrollbars that appear on hover or while scrolling. Preferences persist using the existing theme setting. Existing themes remain available.
+
+
+Glass toolbar corners now clip their inner header layer. Opening Sheets or Takeoff uses rounded panel corners, and dropdown menus remain free to extend outside the toolbar.

@@ -395,3 +395,6 @@ Glass themes apply translucent surfaces, rim highlights and restrained reflectio
 
 
 Appearance now includes independent Light Glass and Dark Glass themes adapted from the published Glassy UI material styles, alongside the existing four themes.
+
+
+Glass toolbar backgrounds are clipped to their rounded outline while dropdown menus remain portaled outside.

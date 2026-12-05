@@ -794,3 +794,6 @@ Unified glass surfaces across panels, toolbars, nested settings rows, menus, tab
 
 
 Added separate Light Glass and Dark Glass themes with source-derived Glassy UI palettes and material recipes, pill controls, recessed inputs, capsule headers, segmented selection styling, and native glass-scrollbar visibility.
+
+
+Fixed rectangular header blur bleeding outside glass toolbar corners; retained portaled dropdowns and rounded expanded panels.
