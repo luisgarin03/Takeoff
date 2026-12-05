@@ -4,6 +4,7 @@ import "../styles/white-glass.css";
 import "../styles/fenceGlassOverlay.css";
 import "../styles/glassContrast.css";
 import "../styles/glassSurfaces.css";
+import "../styles/referenceGlass.css";
 import React, { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import { LOGO_DEFAULTS, useLogoSettings, setLogoSettings } from "../brand/logoSettings.js";
@@ -26,7 +27,7 @@ export default function ThemeSettings({ theme, onClose, onMenuDepth }) {
     <header><div><small>APPEARANCE</small><h2 id="theme-settings-title">Theme</h2></div><button autoFocus onClick={onClose} aria-label="Close theme settings">×</button></header>
     <div className="theme-settings-body">
       <div className="theme-row"><span>App theme</span><ThemeSelect value={theme}/></div>
-      {theme !== "white-glass" && <fieldset className="theme-accent"><legend>Accent color</legend>
+      {! ["white-glass","light-glass","dark-glass"].includes(theme) && <fieldset className="theme-accent"><legend>Accent color</legend>
         <label>Choose any color<input aria-label="App accent color" type="color" value={accent || (theme === "halcyon-glass" ? "#3ad1e0" : theme === "dark" ? "#7aa7ff" : "#3578ff")} onChange={(e) => setAccent(e.target.value)} /></label>
         <div className="theme-row"><output>{(accent || (theme === "halcyon-glass" ? "#3ad1e0" : theme === "dark" ? "#7aa7ff" : "#3578ff")).toUpperCase()}</output><button type="button" disabled={!accent} onClick={() => setAccent(null)}>Reset accent</button></div>
         <p>Changes buttons, highlights, and sliders. Saves automatically.</p>

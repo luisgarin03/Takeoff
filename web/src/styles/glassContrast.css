@@ -1,14 +1,14 @@
 /* Readable chrome text. Document paper, data palettes and renderers keep their colors. */
 @media screen {
- :root:root:root:root:root[data-theme="halcyon-glass"] {--ink:#fff;--ink-soft:#e2e9f4;--ink-muted:#c5d0e0;--ink-secondary:#e2e9f4;--text-faint:#b9c6d8;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) {--ink:#fff;--ink-soft:#e2e9f4;--ink-muted:#c5d0e0;--ink-secondary:#e2e9f4;--text-faint:#b9c6d8;}
  /* Legacy Light fallback paints the child spans black independently of the button. */
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body .tool-menu-popover .dropdown-action > span {color:inherit !important;-webkit-text-fill-color:currentColor !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] body :is(.tool-menu-popover,[role="menu"],[role="listbox"]) {color:#fff !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] body :is(.dropdown-action,[role="menuitem"],[role="option"]) {color:#fff !important;-webkit-text-fill-color:currentColor !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] body :is(.ui-button.ui-button--default,.auth-page-submit,.fence3d button[aria-pressed="true"]) {background:color-mix(in srgb,var(--cobalt) 22%,#101a2d) !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] :is(.material-list-toolbar,.material-list-toolbar label,.material-list-toolbar output,.project-materials-toolbar,.estimate-paper-toolbar) {color:#fff !important;-webkit-text-fill-color:currentColor !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] .estimate-paper-toolbar {background:var(--halcyon-pane) !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] .calendar-workspace {
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body .tool-menu-popover .dropdown-action > span {color:inherit !important;-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) body :is(.tool-menu-popover,[role="menu"],[role="listbox"]) {color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) body :is(.dropdown-action,[role="menuitem"],[role="option"]) {color:#fff !important;-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) body :is(.ui-button.ui-button--default,.auth-page-submit,.fence3d button[aria-pressed="true"]) {background:color-mix(in srgb,var(--cobalt) 22%,#101a2d) !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) :is(.material-list-toolbar,.material-list-toolbar label,.material-list-toolbar output,.project-materials-toolbar,.estimate-paper-toolbar) {color:#fff !important;-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) .estimate-paper-toolbar {background:var(--halcyon-pane) !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) .calendar-workspace {
   --fc-monarch-background:#101a2d;--fc-monarch-foreground:#fff;--fc-monarch-faint-foreground:#aebbd0;--fc-monarch-muted-foreground:#c5d0e0;
   --fc-monarch-border:#34485e;--fc-monarch-strong-border:#52687f;--fc-monarch-faint:#ffffff09;--fc-monarch-muted:#ffffff16;--fc-monarch-strong:#ffffff25;--fc-monarch-stronger:#ffffff30;--fc-monarch-strongest:#ffffff40;
   --fc-monarch-primary:#214052;--fc-monarch-primary-foreground:#fff;--fc-monarch-primary-over:#2b5266;--fc-monarch-primary-down:#183242;
@@ -16,22 +16,22 @@
   --fc-monarch-tertiary:#214052;--fc-monarch-tertiary-foreground:#fff;--fc-monarch-selected:#29425e;--fc-monarch-selected-foreground:#fff;
   --fc-monarch-popover:#142138;--fc-monarch-popover-foreground:#fff;
  }
- :root:root:root:root:root[data-theme="white-glass"] .estimate-paper-toolbar {background:rgba(255,255,255,.9) !important;color:#222 !important;}
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) .estimate-paper-toolbar {background:rgba(255,255,255,.9) !important;color:#222 !important;}
 
- :root:root:root:root:root[data-theme="halcyon-glass"] body .canvas-zoom-action {color:#fff !important;-webkit-text-fill-color:#fff !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] :is(.auth-page-google,.auth-page-modes,.auth-page-modes button,.estimate-paper-toolbar .ui-button--outline) {background:#142138 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] :is(.auth-page-modes button[aria-pressed="true"],.calendar-mini-grid button.is-today,.ew-gate-card>a) {background:#214052 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .material-list-controls {color:var(--ink) !important;}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .material-list-controls :is(label,output) {color:inherit !important;-webkit-text-fill-color:currentColor !important;}
- :root:root:root:root:root[data-theme="white-glass"] .calendar-workspace {--fc-monarch-muted-foreground:#626262;--fc-monarch-faint-foreground:#707070;}
- :root:root:root:root:root[data-theme="white-glass"] .calendar-mini-grid button.is-today {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
- :root:root:root:root:root[data-theme="white-glass"] .calendar-main [role="tablist"] > button[aria-selected="true"] {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
- :root:root:root:root:root[data-theme="halcyon-glass"] .calendar-main [role="tablist"] > button[aria-selected="true"] {background:#214052 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) body .canvas-zoom-action {color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) :is(.auth-page-google,.auth-page-modes,.auth-page-modes button,.estimate-paper-toolbar .ui-button--outline) {background:#142138 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) :is(.auth-page-modes button[aria-pressed="true"],.calendar-mini-grid button.is-today,.ew-gate-card>a) {background:#214052 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .material-list-controls {color:var(--ink) !important;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .material-list-controls :is(label,output) {color:inherit !important;-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) .calendar-workspace {--fc-monarch-muted-foreground:#626262;--fc-monarch-faint-foreground:#707070;}
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) .calendar-mini-grid button.is-today {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) .calendar-main [role="tablist"] > button[aria-selected="true"] {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) .calendar-main [role="tablist"] > button[aria-selected="true"] {background:#214052 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
 
  /* This message overlays the fixed light plan surface, outside document content. */
- :root:root:root:root:root[data-theme="halcyon-glass"] .takeoff-workspace-surface > div[style*="justify-content: center"][style*="font-size: 15px"] {color:#4b5563 !important;}
- :root:root:root:root:root[data-theme="white-glass"] .toolbar-readonly-status strong {color:#b33529 !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) .takeoff-workspace-surface > div[style*="justify-content: center"][style*="font-size: 15px"] {color:#4b5563 !important;}
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) .toolbar-readonly-status strong {color:#b33529 !important;}
 
- :root:root:root:root:root[data-theme="halcyon-glass"] body :is(.btn-primary,button[style*="background: var(--cobalt)"]) {background:#214052 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
- :root:root:root:root:root[data-theme="white-glass"] body .btn-primary {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) body :is(.btn-primary,button[style*="background: var(--cobalt)"]) {background:#214052 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) body .btn-primary {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
 }

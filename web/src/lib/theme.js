@@ -1,3 +1,4 @@
+import {initGlassScrollActivity} from "./glassScrollActivity.js";
 import {isAppTheme,themeDefinition} from "./themeCatalog.js";
 // App chrome theme (light/dark). The <html data-theme> attribute is the source
 // of truth — index.html sets it before first paint. This module changes it and
@@ -42,6 +43,7 @@ export function onThemeChange(fn) {
 // an explicit choice made in another tab syncs here via `storage`
 // (which never fires in the tab that set it, so no double-apply).
 export function initTheme() {
+  initGlassScrollActivity();
   window.addEventListener("storage", (e) => {
     if (e.key === KEY && isAppTheme(e.newValue)) apply(e.newValue);
   });

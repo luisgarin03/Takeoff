@@ -31,3 +31,6 @@ available at <https://github.com/mozilla/pdf.js/blob/master/LICENSE>.
 - **SelfMadeSystem**, Uiverse **warm-lion-64** background: <https://uiverse.io/SelfMadeSystem/warm-lion-64>, MIT. Scoped CSS and a static native splash frame.
 
 Full notices ship in `web/public/asset-licenses.txt`; the startup screen links to `web/public/credits.html`. Regenerate icons with `python3 web/scripts/generate-app-icons.py` (Pillow required only for generation).
+
+
+Glassy UI material styles: Copyright (c) 2026 Glassy UI contributors, MIT License. Adapted palette and material recipes used by Light Glass and Dark Glass. Source: https://github.com/alexburlis/glassyui. Full license: docs/licenses/GLASSY_UI_LICENSE.txt.

@@ -392,3 +392,6 @@ Glass themes include explicit text contrast for nested tool menus, navigation co
 
 
 Glass themes apply translucent surfaces, rim highlights and restrained reflections consistently to app chrome.
+
+
+Appearance now includes independent Light Glass and Dark Glass themes adapted from the published Glassy UI material styles, alongside the existing four themes.

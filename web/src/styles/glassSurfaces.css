@@ -1,46 +1,46 @@
 /* Consistent glass chrome. No filters on document paper, canvases, or WebGL. */
 @media screen {
- :root:root:root:root:root[data-theme="white-glass"] {
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) {
   --chrome-glass:rgba(255,255,255,.76);--chrome-control:rgba(255,255,255,.38);--chrome-hover:rgba(255,255,255,.62);
   --chrome-rim:rgba(255,255,255,.85);--chrome-edge:rgba(0,0,0,.15);--chrome-shadow:0 8px 24px #00000010,inset 0 1px 0 #ffffffb3;
   --chrome-sheen:linear-gradient(145deg,#ffffff7a,transparent 48%,#ffffff12);--chrome-pressed:rgba(45,45,45,.88);--chrome-pressed-ink:#fff;
   --white-glass-pane:var(--chrome-glass);--white-glass-control:var(--chrome-control);
  }
- :root:root:root:root:root[data-theme="halcyon-glass"] {
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) {
   --chrome-glass:rgba(17,28,48,.80);--chrome-control:rgba(8,19,35,.48);--chrome-hover:rgba(33,55,77,.70);
   --chrome-rim:rgba(225,245,255,.24);--chrome-edge:rgba(190,222,245,.23);--chrome-shadow:0 8px 24px #00000026,inset 0 1px 0 #e1f5ff24;
   --chrome-sheen:linear-gradient(145deg,#e1f5ff14,transparent 48%,#ffffff03);--chrome-pressed:rgba(29,63,81,.88);--chrome-pressed-ink:#fff;
   --halcyon-pane:var(--chrome-glass);--halcyon-control:var(--chrome-control);
  }
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) {
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) {
   --glass-toolbar-primary:var(--chrome-glass);--glass-toolbar-secondary:var(--chrome-glass);--glass-toolbar-strip:var(--chrome-control);
   --glass-drawer-bg:var(--chrome-glass);--glass-drawer-header:var(--chrome-control);--glass-control-bg:var(--chrome-control);--glass-control-bg-hover:var(--chrome-hover);
   --glass-border:var(--chrome-edge);--glass-highlight:var(--chrome-rim);--glass-shadow:var(--chrome-shadow);
  }
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body :is(.theme-settings,.panel,.ui-card,.ui-dialog-content,.estimating-toolbar,.estimating-toolbar-panel,.glass-drawer-markups,.conditions-modal,.tool-menu-popover,.theme-select-options,.calendar-workspace,.calendar-settings,.calendar-event-editor,.calendar-event-detail,.ew-panel,.ew-sidebar,.ew-toolbar,.ew-dialog,.ew-gate-card,.auth-page-card,.material-list-editor,.project-materials-panel,.estimate-paper-toolbar,.wb-export-panel,.count-gate-panel,.fence3d-toolbar,.fence3d-viewport-legend,.project-data-header,.app-toast) {
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body :is(.theme-settings,.panel,.ui-card,.ui-dialog-content,.estimating-toolbar,.estimating-toolbar-panel,.glass-drawer-markups,.conditions-modal,.tool-menu-popover,.theme-select-options,.calendar-workspace,.calendar-settings,.calendar-event-editor,.calendar-event-detail,.ew-panel,.ew-sidebar,.ew-toolbar,.ew-dialog,.ew-gate-card,.auth-page-card,.material-list-editor,.project-materials-panel,.estimate-paper-toolbar,.wb-export-panel,.count-gate-panel,.fence3d-toolbar,.fence3d-viewport-legend,.project-data-header,.app-toast) {
   background:var(--chrome-sheen),var(--chrome-glass) !important;border-color:var(--chrome-edge) !important;box-shadow:var(--chrome-shadow);
  }
  /* Interior rows share their parent glass rather than building opaque layers. */
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body :is(.theme-settings header,.theme-settings footer,.theme-settings fieldset,.estimating-toolbar-header,.estimating-toolbar-tabs,.fence3d-camera,.fence3d-header,.fence3d-source,.fence3d-fields,.fence3d-total,.fence3d-edit,.material-list-toolbar,.material-list-controls,.calendar-workspace>header,.calendar-sidebar,.calendar-main [role="tablist"],.wb-toolbar-overlay>.wb-header,.wb-toolbar-overlay>.wb-tools) {
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body :is(.theme-settings header,.theme-settings footer,.theme-settings fieldset,.estimating-toolbar-header,.estimating-toolbar-tabs,.fence3d-camera,.fence3d-header,.fence3d-source,.fence3d-fields,.fence3d-total,.fence3d-edit,.material-list-toolbar,.material-list-controls,.calendar-workspace>header,.calendar-sidebar,.calendar-main [role="tablist"],.wb-toolbar-overlay>.wb-header,.wb-toolbar-overlay>.wb-tools) {
   background:var(--chrome-sheen),var(--chrome-control) !important;border-color:var(--chrome-edge) !important;
  }
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body :where(button,.ui-button,input:not([type="color"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),textarea,select):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):not([style*="background"]):not(.condition-swatch):not(.toolbar-profile-avatar) {
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body :where(button,.ui-button,input:not([type="color"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),textarea,select):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):not([style*="background"]):not(.condition-swatch):not(.toolbar-profile-avatar) {
   background:var(--chrome-sheen),var(--chrome-control) !important;border-color:var(--chrome-edge) !important;box-shadow:inset 0 1px 0 var(--chrome-rim),0 1px 3px #0000000d;
  }
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body button:not([style*="background"]):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):hover:not(:disabled) {background:var(--chrome-sheen),var(--chrome-hover) !important;}
- :root:root:root:root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body :is(.ui-button--default,.btn-primary,button[aria-pressed="true"],button[aria-selected="true"],.auth-page-submit,.calendar-mini-grid button.is-today):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):not([style*="background"]) {
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body button:not([style*="background"]):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):hover:not(:disabled) {background:var(--chrome-sheen),var(--chrome-hover) !important;}
+ :root:root:root:root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body :is(.ui-button--default,.btn-primary,button[aria-pressed="true"],button[aria-selected="true"],.auth-page-submit,.calendar-mini-grid button.is-today):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):not([style*="background"]) {
   background:linear-gradient(145deg,#ffffff1f,transparent 60%),var(--chrome-pressed) !important;color:var(--chrome-pressed-ink) !important;-webkit-text-fill-color:var(--chrome-pressed-ink) !important;
  }
  /* Frost only bounded floating chrome. Inputs and nested rows do not each blur. */
  @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
-  :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body :is(.theme-settings,.tool-menu-popover,.theme-select-options,.estimating-toolbar,.fence3d-settings,.fence3d-viewport-legend,.app-toast,.wb-export-panel,.ew-dialog) {backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);}
+  :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body :is(.theme-settings,.tool-menu-popover,.theme-select-options,.estimating-toolbar,.fence3d-settings,.fence3d-viewport-legend,.app-toast,.wb-export-panel,.ew-dialog) {backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);}
  }
  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
-  :root:root:root:root:root[data-theme="white-glass"] {--chrome-glass:rgba(255,255,255,.96);}
-  :root:root:root:root:root[data-theme="halcyon-glass"] {--chrome-glass:rgba(17,28,48,.96);}
+  :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) {--chrome-glass:rgba(255,255,255,.96);}
+  :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) {--chrome-glass:rgba(17,28,48,.96);}
  }
 
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body :is(.canvas-zoom-action,button[style*="background: var(--paper"]):not(:where(.material-list-paper,.estimate-paper,.wb-preview,.wb-note,.sow-panel) *) {background:var(--chrome-sheen),var(--chrome-glass) !important;border-color:var(--chrome-edge) !important;box-shadow:inset 0 1px 0 var(--chrome-rim);}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body :is(.canvas-zoom-action,button[style*="background: var(--paper"]):not(:where(.material-list-paper,.estimate-paper,.wb-preview,.wb-note,.sow-panel) *) {background:var(--chrome-sheen),var(--chrome-glass) !important;border-color:var(--chrome-edge) !important;box-shadow:inset 0 1px 0 var(--chrome-rim);}
 
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) body .splash-landing button:not([style*="background: var(--cobalt)"]) {color:var(--ink) !important;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) body .splash-landing button:not([style*="background: var(--cobalt)"]) {color:var(--ink) !important;}
 }

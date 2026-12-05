@@ -1,20 +1,20 @@
 /* Overlay the single live renderer; never create a second WebGL scene. */
 @media screen and (min-width:1051px) {
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .fence3d {--fence-settings-overlay:250px;}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .fence3d.settings-collapsed {--fence-settings-overlay:38px;}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .fence3d-view {grid-column:1 / -1;grid-row:2;isolation:isolate;}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .fence3d-settings {grid-column:2;grid-row:2;position:relative;z-index:6;background:var(--fence-settings-glass) !important;box-shadow:-8px 0 24px #00000014;}
- :root:root:root:root:root[data-theme="white-glass"] {--fence-settings-glass:rgba(255,255,255,.73);}
- :root:root:root:root:root[data-theme="halcyon-glass"] {--fence-settings-glass:rgba(17,28,48,.66);}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) :is(.fence3d-viewport-legend,.fence3d-viewport-legend-reopen) {right:calc(var(--fence-settings-overlay) + 8px);}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .fence3d-viewport-legend {width:min(280px,calc(100% - var(--fence-settings-overlay) - 16px));}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) :is(.fence3d-settings-toggle,.fence3d-settings-search) {background:var(--fence-settings-glass) !important;}
- :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .fence3d-total {background:transparent;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .fence3d {--fence-settings-overlay:250px;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .fence3d.settings-collapsed {--fence-settings-overlay:38px;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .fence3d-view {grid-column:1 / -1;grid-row:2;isolation:isolate;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .fence3d-settings {grid-column:2;grid-row:2;position:relative;z-index:6;background:var(--fence-settings-glass) !important;box-shadow:-8px 0 24px #00000014;}
+ :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) {--fence-settings-glass:rgba(255,255,255,.73);}
+ :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) {--fence-settings-glass:rgba(17,28,48,.66);}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) :is(.fence3d-viewport-legend,.fence3d-viewport-legend-reopen) {right:calc(var(--fence-settings-overlay) + 8px);}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .fence3d-viewport-legend {width:min(280px,calc(100% - var(--fence-settings-overlay) - 16px));}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) :is(.fence3d-settings-toggle,.fence3d-settings-search) {background:var(--fence-settings-glass) !important;}
+ :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .fence3d-total {background:transparent;}
  @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
-  :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="white-glass"]) .fence3d-settings {backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}
+  :root:root:root:root:root:is(:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]),:is([data-theme="white-glass"],[data-theme="light-glass"])) .fence3d-settings {backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}
  }
  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
-  :root:root:root:root:root[data-theme="white-glass"] {--fence-settings-glass:rgba(255,255,255,.92);}
-  :root:root:root:root:root[data-theme="halcyon-glass"] {--fence-settings-glass:rgba(17,28,48,.92);}
+  :root:root:root:root:root:is([data-theme="white-glass"],[data-theme="light-glass"]) {--fence-settings-glass:rgba(255,255,255,.92);}
+  :root:root:root:root:root:is([data-theme="halcyon-glass"],[data-theme="dark-glass"]) {--fence-settings-glass:rgba(17,28,48,.92);}
  }
 }

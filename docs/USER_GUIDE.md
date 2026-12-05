@@ -1362,3 +1362,6 @@ Halcyon Glass uses white text on dark interface surfaces. White Glass uses dark 
 
 
 Both glass themes use translucent panels, toolbars, menus and controls. Floating chrome is frosted to keep text readable; document paper, plan imagery, measurement colors and 3D models retain their original appearance.
+
+
+Choose Light Glass or Dark Glass in Appearance → App theme for the Glassy UI reference palette, rounded glass controls, recessed fields, floating capsule headers, and thin scrollbars that appear on hover or while scrolling. Preferences persist using the existing theme setting. Existing themes remain available.

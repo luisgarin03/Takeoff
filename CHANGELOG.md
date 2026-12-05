@@ -791,3 +791,6 @@ Fixed glass-theme contrast in nested tool-menu labels/icons, canvas zoom control
 
 
 Unified glass surfaces across panels, toolbars, nested settings rows, menus, tabs and form controls in both glass themes; added frosted Appearance dialog and preserved document/rendering surfaces.
+
+
+Added separate Light Glass and Dark Glass themes with source-derived Glassy UI palettes and material recipes, pill controls, recessed inputs, capsule headers, segmented selection styling, and native glass-scrollbar visibility.

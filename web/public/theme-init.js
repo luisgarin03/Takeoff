@@ -10,8 +10,8 @@
 (function () {
   var t = null;
   try { t = localStorage.getItem("opentakeoff_theme"); } catch (e) {}
-  if (t !== "light" && t !== "dark" && t !== "halcyon-glass" && t !== "white-glass") t = "dark";
+  if (t !== "light" && t !== "dark" && t !== "halcyon-glass" && t !== "white-glass" && t !== "light-glass" && t !== "dark-glass") t = "dark";
   document.documentElement.setAttribute("data-theme", t);
   document.querySelector('meta[name="theme-color"]')
-    .setAttribute("content", t === "white-glass" ? "#f5f5f5" : t === "halcyon-glass" ? "#0e1424" : t === "dark" ? "#121c2c" : "#f4efe0");
+    .setAttribute("content", t === "light-glass" ? "#faf9f7" : t === "dark-glass" ? "#1c1c1e" : t === "white-glass" ? "#f5f5f5" : t === "halcyon-glass" ? "#0e1424" : t === "dark" ? "#121c2c" : "#f4efe0");
 })();
