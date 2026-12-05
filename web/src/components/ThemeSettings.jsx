@@ -3,6 +3,7 @@ import "../styles/halcyon-glass.css";
 import "../styles/white-glass.css";
 import "../styles/fenceGlassOverlay.css";
 import "../styles/glassContrast.css";
+import "../styles/glassSurfaces.css";
 import React, { useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import { LOGO_DEFAULTS, useLogoSettings, setLogoSettings } from "../brand/logoSettings.js";

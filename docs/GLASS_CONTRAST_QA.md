@@ -11,3 +11,7 @@ Additional fixes cover canvas zoom controls, primary actions, authentication mod
 After corrections, no chrome text contrast findings remained in the sampled components. The scan composites ancestor backgrounds and supports browser color(srgb) values, excludes disabled controls and document surfaces, and is supplemented by screenshot inspection. Intentional gradient-clipped branding and the user-colored Terracotta test label are excluded from chrome findings. This is a sampled contrast audit, not a claim of complete WCAG certification.
 
 Authenticated mailbox contents, billing transactions, cloud account actions, and external map imagery were not exercised. The property map check covers its controls/loading view. Existing integration logic is unchanged. Full npm run check is required before deployment.
+
+## Full glass surfaces follow-up
+
+A shared glassSurfaces stylesheet now provides translucent panel/control fills, inner rim highlights, restrained reflections, and glass selected states throughout both themes. Appearance, tool menus, floating chrome, component legends, and 3D settings receive bounded background frosting; nested fields and table contents do not add their own blur passes. Document paper, plan canvases, WebGL rendering surfaces, and palette swatches are excluded. Unsupported backdrop-filter environments use higher-opacity surfaces. Chrome dimensions and app behavior are unchanged. The existing 22-case browser audit was rerun with the new surfaces and selected-control contrast corrected before release.

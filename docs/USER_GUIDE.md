@@ -1359,3 +1359,6 @@ In Halcyon Glass and White Glass, desktop 3D settings overlay the live viewport.
 
 
 Halcyon Glass uses white text on dark interface surfaces. White Glass uses dark text on pale surfaces and white text on dark selected controls. Printed document pages and condition/markup palettes retain their original colors.
+
+
+Both glass themes use translucent panels, toolbars, menus and controls. Floating chrome is frosted to keep text readable; document paper, plan imagery, measurement colors and 3D models retain their original appearance.

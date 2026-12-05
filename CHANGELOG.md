@@ -788,3 +788,6 @@ Extended the desktop 3D viewport behind glass-theme settings with readable frost
 
 
 Fixed glass-theme contrast in nested tool-menu labels/icons, canvas zoom controls, primary actions, authentication, Calendar, material-list controls, and estimate editor chrome.
+
+
+Unified glass surfaces across panels, toolbars, nested settings rows, menus, tabs and form controls in both glass themes; added frosted Appearance dialog and preserved document/rendering surfaces.

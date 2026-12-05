@@ -389,3 +389,6 @@ Glass themes show the live 3D scene behind the translucent desktop settings pane
 
 
 Glass themes include explicit text contrast for nested tool menus, navigation controls, Calendar, authentication, and document-editor chrome.
+
+
+Glass themes apply translucent surfaces, rim highlights and restrained reflections consistently to app chrome.
