@@ -782,3 +782,6 @@ App branding is ESTIMATING across authentication, workspace/Whiteboard headers, 
 
 
 Added independently selectable White Glass appearance with monochrome controls, saved theme selection, and lightweight frosted menus.
+
+
+Extended the desktop 3D viewport behind glass-theme settings with readable frosted controls; preserves the single renderer and compact-screen layout.

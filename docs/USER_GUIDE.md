@@ -1353,3 +1353,6 @@ App branding is ESTIMATING across authentication, workspace/Whiteboard headers, 
 
 
 Choose White Glass in Appearance → App theme for white translucent panels and neutral controls. Existing accent preferences are retained for other themes. Drawing and document colors are unchanged.
+
+
+In Halcyon Glass and White Glass, desktop 3D settings overlay the live viewport. Collapse settings to reveal more of the scene. On smaller screens, settings retain their stacked layout.

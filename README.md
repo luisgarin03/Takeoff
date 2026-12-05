@@ -383,3 +383,6 @@ Run `npm run check` from `web` before pushing. After pushing, verify Cloudflare 
 
 
 White Glass is available in Appearance → App theme. It uses neutral white glass chrome without colored accents.
+
+
+Glass themes show the live 3D scene behind the translucent desktop settings panel.
