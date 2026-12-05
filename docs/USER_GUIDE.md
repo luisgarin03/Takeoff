@@ -1350,3 +1350,6 @@ Cloudflare hosting serves the app at app.estimating.studio. See CLOUDFLARE_DEPLO
 
 
 App branding is ESTIMATING across authentication, workspace/Whiteboard headers, browser tabs, installed web-app metadata and native display names.
+
+
+Choose White Glass in Appearance → App theme for white translucent panels and neutral controls. Existing accent preferences are retained for other themes. Drawing and document colors are unchanged.

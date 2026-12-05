@@ -1,3 +1,4 @@
+import {isAppTheme,themeDefinition} from "./themeCatalog.js";
 // App chrome theme (light/dark). The <html data-theme> attribute is the source
 // of truth — index.html sets it before first paint. This module changes it and
 // keeps explicit choices in sync with other tabs; tokens.css does the
@@ -10,20 +11,24 @@ const EVT = "opentakeoff:theme";
 function apply(t) {
   document.documentElement.setAttribute("data-theme", t);
   document.querySelector('meta[name="theme-color"]')
-    ?.setAttribute("content", t === "dark" ? "#121c2c" : "#f4efe0");
+    ?.setAttribute("content", themeDefinition(t)?.browserColor || "#121c2c");
   window.dispatchEvent(new CustomEvent(EVT, { detail: t }));
 }
 
 export function getTheme() {
-  return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  const theme=document.documentElement.getAttribute("data-theme");
+  return isAppTheme(theme)?theme:"light";
 }
 
-export function toggleTheme() {
-  const next = getTheme() === "dark" ? "light" : "dark";
+export function setTheme(next) {
+  if(!isAppTheme(next))return getTheme();
   apply(next);
   try { localStorage.setItem(KEY, next); } catch { /* private mode — session-only */ }
   return next;
 }
+
+// Preserve the legacy Light/Dark toggle for existing callers.
+export function toggleTheme(){return setTheme(getTheme()==="dark"?"light":"dark");}
 
 // Subscribe React state to any theme change (toggle, OS flip, other tab).
 // Returns the unsubscribe fn, so it can be a useEffect body directly.
@@ -38,6 +43,6 @@ export function onThemeChange(fn) {
 // (which never fires in the tab that set it, so no double-apply).
 export function initTheme() {
   window.addEventListener("storage", (e) => {
-    if (e.key === KEY && (e.newValue === "light" || e.newValue === "dark")) apply(e.newValue);
+    if (e.key === KEY && isAppTheme(e.newValue)) apply(e.newValue);
   });
 }

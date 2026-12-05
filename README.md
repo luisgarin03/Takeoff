@@ -380,3 +380,6 @@ Run `npm run check` from `web` before pushing. After pushing, verify Cloudflare 
 
 
 **Chain-link end-post marks:** the 2D canvas draws end posts as thick T bars perpendicular to the fence run, while corner, 3-way, and 4-way posts keep their distinct symbols.
+
+
+White Glass is available in Appearance → App theme. It uses neutral white glass chrome without colored accents.

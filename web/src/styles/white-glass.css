@@ -1,0 +1,105 @@
+/* Independent neutral white glass chrome. Renderers and document paper are preserved. */
+@media screen {
+ :root:root:root:root:root[data-theme="white-glass"] {
+  color-scheme:light;
+  --paper-bright:#e4e4e4;--paper-cream:#dedede;--paper-shadow:#d3d3d3;
+  --ink:#222222;--ink-soft:#353535;--ink-muted:#515151;--ink-faint:#bdbdbd;
+  --ink-secondary:#404040;--text-faint:#6f6f6f;
+  --cobalt:#444444;--cobalt-deep:#434343;--accent-contrast:#ffffff;
+  --c-positive:#4e4e4e;--c-warning:#4a4a4a;--c-danger:#5e5e5e;
+  --surface-pop:#d4d4d4;--tint-select:#cccccc;--tint-active:#cdcdcd;
+  --well:#ffffff;--hairline-warm:#bdbdbd;--divider-soft:#cdcdcd;--scrim:rgba(255,255,255,.65);
+  --shadow-1:0 2px 12px #f4f4f440;--shadow-2:0 22px 60px #f4f4f480;--shadow-pop:0 18px 42px #f4f4f480;
+  --ring:0 0 0 3px #5d5d5d4a;
+  --field-bg:#e7e7e7;--field-ink:#222222;--field-border:#bdbdbd;--field-scheme:light;--field-placeholder:#6f6f6f;
+  --background:#e9e9e9;--foreground:#222222;--card:#dedede;--card-foreground:#222222;
+  --popover:#dedede;--popover-foreground:#222222;--primary:var(--cobalt);--primary-foreground:var(--accent-contrast);
+  --secondary:#d3d3d3;--secondary-foreground:#353535;--muted:#dedede;--muted-foreground:#515151;
+  --accent:#cccccc;--accent-foreground:#313131;--destructive:#5e5e5e;--destructive-foreground:#e9e9e9;
+  --border:#bdbdbd;--input:#bdbdbd;--sidebar:#e4e4e4;--sidebar-foreground:#222222;
+  --sidebar-primary:var(--cobalt);--sidebar-primary-foreground:var(--accent-contrast);--sidebar-accent:#cccccc;--sidebar-border:#bdbdbd;
+  --workspace-surface:#e4e4e4;--workspace-muted:#dedede;--workspace-border:#bdbdbd;--workspace-foreground:#222222;--workspace-secondary:#515151;
+  --glass-opacity:.88;--glass-blur:14px;--glass-border:rgba(255,255,255,.18);
+  --glass-shadow:inset 0 1px 0 #23232312,0 12px 34px #f4f4f452;--glass-highlight:rgba(255,255,255,.12);
+  --white-glass-pane:rgba(255,255,255,.90);--white-glass-control:rgba(255,255,255,.76);
+  --white-glass-sheen:linear-gradient(150deg,rgba(255,255,255,.07),transparent 60%);
+  --glass-toolbar-primary:var(--white-glass-pane);--glass-toolbar-secondary:rgba(255,255,255,.9);--glass-toolbar-strip:rgba(255,255,255,.92);
+  --glass-toolbar-border:var(--glass-border);--glass-toolbar-highlight:var(--glass-highlight);--glass-toolbar-shadow:var(--glass-shadow);
+  --glass-toolbar-blur:14px;--glass-toolbar-saturate:1.05;
+  --glass-control-bg:var(--white-glass-control);--glass-control-bg-hover:#cfcfcf;--glass-control-border:var(--glass-border);
+  --glass-control-text:#222222;--glass-control-muted:#515151;
+  --glass-drawer-bg:var(--white-glass-pane);--glass-drawer-header:rgba(255,255,255,.92);
+  --glass-drawer-border:var(--glass-border);--glass-drawer-highlight:var(--glass-highlight);--glass-drawer-shadow:var(--glass-shadow);
+  --fc-page-bg-color:#e4e4e4;--fc-neutral-bg-color:#dedede;--fc-neutral-text-color:#515151;--fc-border-color:#bdbdbd;
+  --fc-button-bg-color:#d3d3d3;--fc-button-border-color:#bdbdbd;--fc-button-text-color:#222222;
+  --fc-button-hover-bg-color:#c1c1c1;--fc-button-active-bg-color:#b6b6b6;--fc-today-bg-color:#5d5d5d0d;
+ }
+ :root:root:root:root:root[data-theme="white-glass"] body {
+  background:radial-gradient(ellipse at 12% 0%,#cbcbcb50,transparent 55%),radial-gradient(ellipse at 95% 60%,#d0d0d028,transparent 55%),#e9e9e9;
+ }
+ /* Color-only treatments for large workspaces. No blur or animation on their contents. */
+ :root:root:root:root:root[data-theme="white-glass"] :is(.splash-landing,.auth-page,.ew-app,.wb,.material-list-scroll,.project-materials-scroll) {
+  background-color:#e9e9e9;background-image:radial-gradient(ellipse at 12% 0%,#cbcbcb38,transparent 65%) !important;
+ }
+ :root:root:root:root:root[data-theme="white-glass"] :is(.color-bends-background,.auth-page>.color-bends-background){opacity:.18;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.splash-content,.auth-page-card,.panel,.ui-card,.ui-dialog-content,.theme-settings,.project-calendar,.calendar-workspace,.calendar-settings,.calendar-event-editor,.material-list-editor,.project-materials-panel,.ew-dialog,.ew-panel,.ew-toolbar,.ew-sidebar,.wb-export-panel,.count-gate-panel,.fence3d-toolbar,.fence3d-settings,.fence3d-viewport-legend,.app-toast) {
+  background-color:var(--white-glass-pane) !important;background-image:var(--white-glass-sheen) !important;
+  border-color:var(--glass-border) !important;color:var(--ink);box-shadow:var(--glass-shadow);
+ }
+ :root:root:root:root:root[data-theme="white-glass"] :is(.estimating-toolbar,.estimating-toolbar-panel,.glass-drawer-markups,.conditions-modal,.wb-toolbar-overlay>.wb-header,.wb-toolbar-overlay>.wb-tools,.project-data-header,.material-list-toolbar,.theme-settings header,.theme-settings footer) {
+  background:var(--white-glass-sheen),var(--white-glass-pane) !important;border-color:var(--glass-border) !important;color:var(--ink) !important;box-shadow:var(--glass-shadow);
+ }
+ /* Menus and compact floating chrome are the only frosted surfaces. Avoid
+    blurring large dialogs, scrolling tables or any ancestor of a renderer. */
+ @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  :root:root:root:root:root[data-theme="white-glass"] :is(.tool-menu-popover,.tool-menu-panel,.tm-menu,.theme-select-options,.app-toast,.wb-toolbar-overlay>.wb-header,.ew-toolbar,.estimating-toolbar-header) {
+   background:var(--white-glass-pane) !important;backdrop-filter:blur(var(--glass-blur));-webkit-backdrop-filter:blur(var(--glass-blur));
+  }
+ }
+ @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  :root:root:root:root:root[data-theme="white-glass"] {--white-glass-pane:#dedede;}
+ }
+ /* Fields use dark recessed fills. Printed document forms and file previews
+    keep their own white-paper presentation. Color pickers retain user colors. */
+ :root:root:root:root:root[data-theme="white-glass"] :is(input:not([type="color"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),textarea,select):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *) {
+  background-color:var(--white-glass-control) !important;color:var(--ink) !important;border-color:var(--glass-border) !important;
+  box-shadow:inset 0 1px 3px #f4f4f440;
+ }
+ :root:root:root:root:root[data-theme="white-glass"] input::placeholder,:root:root:root:root:root[data-theme="white-glass"] textarea::placeholder {color:#6f6f6f;opacity:1;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-note,.sow-panel){--field-bg:#ffffff;--field-ink:#000000;--field-border:#6c6c6c;--field-scheme:light;--field-placeholder:#b1b1b1;}
+ :root:root:root:root:root[data-theme="white-glass"] option {background:#dedede;color:#222222;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(input[type="checkbox"],input[type="radio"],input[type="range"]) {accent-color:var(--cobalt);}
+ /* Only unpainted chrome buttons: never overwrite color swatches or condition palettes. */
+ :root:root:root:root:root[data-theme="white-glass"] button:not([style*="background"]):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):not(.toolbar-profile-avatar):not(.condition-swatch) {
+  background-image:var(--white-glass-sheen);border-color:var(--glass-border);color:var(--ink);-webkit-text-fill-color:currentColor !important;
+ }
+ :root:root:root:root:root[data-theme="white-glass"] :is(.ui-button--default,.auth-page-submit) {background-color:var(--cobalt) !important;color:var(--accent-contrast) !important;border-color:var(--cobalt) !important;}
+ :root:root:root:root:root[data-theme="white-glass"] .ui-button--destructive {background-color:#cecece;color:#333333;}
+ :root:root:root:root:root[data-theme="white-glass"] button:not([style*="background"]):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):hover:not(:disabled) {border-color:#686868;box-shadow:inset 0 1px 0 #23232324;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(button,a,input,textarea,select,[tabindex]):focus-visible {outline-color:var(--cobalt);}
+ :root:root:root:root:root[data-theme="white-glass"] :is([role="option"][aria-selected="true"],.estimating-toolbar-tabs button[aria-selected="true"],.markup-workspace-tabs button[aria-selected="true"],.ew-tab[aria-selected="true"]) {background:var(--tint-select) !important;color:#313131 !important;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.theme-select-options,.tool-menu-popover,.tool-menu-panel,.tm-menu,[role="tooltip"]) {background-color:#dedede;border-color:var(--glass-border);color:var(--ink);box-shadow:var(--glass-shadow);}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.ui-table-head,.project-calendar-weekday,.ew-table th) {background:#d7d7d7;color:var(--ink-muted);}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.ui-table-cell,.project-calendar-day,.ew-table td) {border-color:var(--glass-border);}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.calendar-editor,.calendar-settings,.calendar-event-details) {background:var(--white-glass-pane);color:var(--ink);border-color:var(--glass-border);}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.theme-select-options,.tool-menu-popover,.tool-menu-panel,.tm-menu,.ew-sidebar,.fence3d-settings,.material-list-scroll,.project-calendar-scroll) {scrollbar-color:#a9a9a9 #e9e9e9;}
+ @media (prefers-reduced-motion:reduce) {
+  :root:root:root:root:root[data-theme="white-glass"] :is(.theme-select-options,.ui-button,.app-toast,.auth-page-card) {animation:none !important;transition:none !important;}
+ }
+ :root:root:root:root:root[data-theme="white-glass"] body :is(.tool-menu-popover,[role="menu"],[role="listbox"]){background:var(--white-glass-pane) !important;color:var(--ink) !important;border-color:var(--glass-border) !important;box-shadow:var(--glass-shadow) !important;color-scheme:light;}
+ :root:root:root:root:root[data-theme="white-glass"] body :is(.dropdown-action,[role="menuitem"],[role="option"]){color:var(--ink) !important;-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root[data-theme="white-glass"] body :is(.dropdown-action,[role="menuitem"],[role="option"]):is(:hover,:focus-visible){background:var(--tint-select) !important;}
+ :root:root:root:root:root[data-theme="white-glass"] body [role="option"][aria-selected="true"]{background:var(--tint-select) !important;}
+ :root:root:root:root:root[data-theme="white-glass"] body select{color-scheme:light;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.wb-title,.wb-title span,.wb-resolution,.wb-header-utilities,.estimating-toolbar-account){color:var(--ink);}
+
+ :root:root:root:root:root[data-theme="white-glass"] button:not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *){-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.estimating-toolbar .sheet-tab-icon,.toolbar-visibility-toggle,.wb-toolbar-reveal){color:var(--ink) !important;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.toolbar-visibility-toggle,.wb-toolbar-reveal){background:var(--white-glass-pane) !important;}
+
+
+ :root:root:root:root:root[data-theme="white-glass"] {--custom-accent:#444444 !important;--custom-accent-contrast:#fff !important;--cobalt:#444 !important;--accent-contrast:#fff !important;--glass-border:rgba(0,0,0,.14);--white-glass-pane:rgba(255,255,255,.87);--white-glass-control:rgba(255,255,255,.78);--glass-shadow:inset 0 1px 0 #fff,0 12px 34px #00000012;--ring:0 0 0 3px #00000028;}
+ :root:root:root:root:root[data-theme="white-glass"] .color-bends-background {visibility:hidden;}
+ :root:root:root:root:root[data-theme="white-glass"] body .ui-button.ui-button--default {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
+ :root:root:root:root:root[data-theme="white-glass"] :is(.material-list-toolbar,.material-list-toolbar label,.material-list-toolbar output,.project-materials-toolbar){color:var(--ink) !important;-webkit-text-fill-color:currentColor !important;}
+}

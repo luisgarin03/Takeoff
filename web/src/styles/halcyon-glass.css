@@ -1,0 +1,102 @@
+/* Halcyon Glass: isolated chrome skin, inspired by Glassy UI Halcyon's
+   midnight/aqua palette and illuminated rims. Original app typography/layout.
+   No canvas, SVG/markup, document paper, WebGL or condition-color rules. */
+@media screen {
+ :root:root:root:root:root[data-theme="halcyon-glass"] {
+  color-scheme:dark;
+  --paper-bright:#101a2d;--paper-cream:#142138;--paper-shadow:#1c2e46;
+  --ink:#f3f5fa;--ink-soft:#d5e1ee;--ink-muted:#b9c1d2;--ink-faint:#34485e;
+  --ink-secondary:#c7d5e6;--text-faint:#959fb4;
+  --cobalt:var(--custom-accent,#3ad1e0);--cobalt-deep:#87e3e9;--accent-contrast:var(--custom-accent-contrast,#062a30);
+  --c-positive:#83d8ba;--c-warning:#f1c47b;--c-danger:#ff9aac;
+  --surface-pop:#1a2d44;--tint-select:#183a4c;--tint-active:#183b3b;
+  --well:#fff;--hairline-warm:#34485e;--divider-soft:#24354c;--scrim:rgba(2,6,18,.65);
+  --shadow-1:0 2px 12px #02071240;--shadow-2:0 22px 60px #02071280;--shadow-pop:0 18px 42px #02071280;
+  --ring:0 0 0 3px #3ad1e04a;
+  --field-bg:#0b1729;--field-ink:#f3f5fa;--field-border:#34485e;--field-scheme:dark;--field-placeholder:#959fb4;
+  --background:#0e1424;--foreground:#f3f5fa;--card:#142138;--card-foreground:#f3f5fa;
+  --popover:#142138;--popover-foreground:#f3f5fa;--primary:var(--cobalt);--primary-foreground:var(--accent-contrast);
+  --secondary:#1c2e46;--secondary-foreground:#d5e1ee;--muted:#142138;--muted-foreground:#b9c1d2;
+  --accent:#183a4c;--accent-foreground:#b4f1f3;--destructive:#ff9aac;--destructive-foreground:#270d14;
+  --border:#34485e;--input:#34485e;--sidebar:#101a2d;--sidebar-foreground:#f3f5fa;
+  --sidebar-primary:var(--cobalt);--sidebar-primary-foreground:var(--accent-contrast);--sidebar-accent:#183a4c;--sidebar-border:#34485e;
+  --workspace-surface:#101a2d;--workspace-muted:#142138;--workspace-border:#34485e;--workspace-foreground:#f3f5fa;--workspace-secondary:#b9c1d2;
+  --glass-opacity:.88;--glass-blur:14px;--glass-border:rgba(178,222,235,.18);
+  --glass-shadow:inset 0 1px 0 #dbfaff12,0 12px 34px #02071252;--glass-highlight:rgba(213,250,255,.12);
+  --halcyon-pane:rgba(17,28,48,.90);--halcyon-control:rgba(5,15,30,.76);
+  --halcyon-sheen:linear-gradient(150deg,rgba(168,236,246,.07),transparent 60%);
+  --glass-toolbar-primary:var(--halcyon-pane);--glass-toolbar-secondary:rgba(20,34,55,.9);--glass-toolbar-strip:rgba(14,25,44,.92);
+  --glass-toolbar-border:var(--glass-border);--glass-toolbar-highlight:var(--glass-highlight);--glass-toolbar-shadow:var(--glass-shadow);
+  --glass-toolbar-blur:14px;--glass-toolbar-saturate:1.05;
+  --glass-control-bg:var(--halcyon-control);--glass-control-bg-hover:#1c354c;--glass-control-border:var(--glass-border);
+  --glass-control-text:#f3f5fa;--glass-control-muted:#b9c1d2;
+  --glass-drawer-bg:var(--halcyon-pane);--glass-drawer-header:rgba(22,37,60,.92);
+  --glass-drawer-border:var(--glass-border);--glass-drawer-highlight:var(--glass-highlight);--glass-drawer-shadow:var(--glass-shadow);
+  --fc-page-bg-color:#101a2d;--fc-neutral-bg-color:#142138;--fc-neutral-text-color:#b9c1d2;--fc-border-color:#34485e;
+  --fc-button-bg-color:#183048;--fc-button-border-color:#34485e;--fc-button-text-color:#f3f5fa;
+  --fc-button-hover-bg-color:#25465e;--fc-button-active-bg-color:#24566a;--fc-today-bg-color:#3ad1e00d;
+ }
+ :root:root:root:root:root[data-theme="halcyon-glass"] body {
+  background:radial-gradient(ellipse at 12% 0%,#1b3b5350,transparent 55%),radial-gradient(ellipse at 95% 60%,#10383f28,transparent 55%),#0e1424;
+ }
+ /* Color-only treatments for large workspaces. No blur or animation on their contents. */
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.splash-landing,.auth-page,.ew-app,.wb,.material-list-scroll,.project-materials-scroll) {
+  background-color:#0e1424;background-image:radial-gradient(ellipse at 12% 0%,#1b3b5338,transparent 65%) !important;
+ }
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.color-bends-background,.auth-page>.color-bends-background){opacity:.18;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.splash-content,.auth-page-card,.panel,.ui-card,.ui-dialog-content,.theme-settings,.project-calendar,.calendar-workspace,.calendar-settings,.calendar-event-editor,.material-list-editor,.project-materials-panel,.ew-dialog,.ew-panel,.ew-toolbar,.ew-sidebar,.wb-export-panel,.count-gate-panel,.fence3d-toolbar,.fence3d-settings,.fence3d-viewport-legend,.app-toast) {
+  background-color:var(--halcyon-pane) !important;background-image:var(--halcyon-sheen) !important;
+  border-color:var(--glass-border) !important;color:var(--ink);box-shadow:var(--glass-shadow);
+ }
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.estimating-toolbar,.estimating-toolbar-panel,.glass-drawer-markups,.conditions-modal,.wb-toolbar-overlay>.wb-header,.wb-toolbar-overlay>.wb-tools,.project-data-header,.material-list-toolbar,.theme-settings header,.theme-settings footer) {
+  background:var(--halcyon-sheen),var(--halcyon-pane) !important;border-color:var(--glass-border) !important;color:var(--ink) !important;box-shadow:var(--glass-shadow);
+ }
+ /* Menus and compact floating chrome are the only frosted surfaces. Avoid
+    blurring large dialogs, scrolling tables or any ancestor of a renderer. */
+ @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  :root:root:root:root:root[data-theme="halcyon-glass"] :is(.tool-menu-popover,.tool-menu-panel,.tm-menu,.theme-select-options,.app-toast,.wb-toolbar-overlay>.wb-header,.ew-toolbar,.estimating-toolbar-header) {
+   background:var(--halcyon-pane) !important;backdrop-filter:blur(var(--glass-blur));-webkit-backdrop-filter:blur(var(--glass-blur));
+  }
+ }
+ @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  :root:root:root:root:root[data-theme="halcyon-glass"] {--halcyon-pane:#142138;}
+ }
+ /* Fields use dark recessed fills. Printed document forms and file previews
+    keep their own white-paper presentation. Color pickers retain user colors. */
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(input:not([type="color"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]),textarea,select):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *) {
+  background-color:var(--halcyon-control) !important;color:var(--ink) !important;border-color:var(--glass-border) !important;
+  box-shadow:inset 0 1px 3px #02071240;
+ }
+ :root:root:root:root:root[data-theme="halcyon-glass"] input::placeholder,:root:root:root:root:root[data-theme="halcyon-glass"] textarea::placeholder {color:#959fb4;opacity:1;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-note,.sow-panel){--field-bg:#fff;--field-ink:#000;--field-border:#a1a1aa;--field-scheme:light;--field-placeholder:#52525b;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] option {background:#142138;color:#f3f5fa;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(input[type="checkbox"],input[type="radio"],input[type="range"]) {accent-color:var(--cobalt);}
+ /* Only unpainted chrome buttons: never overwrite color swatches or condition palettes. */
+ :root:root:root:root:root[data-theme="halcyon-glass"] button:not([style*="background"]):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):not(.toolbar-profile-avatar):not(.condition-swatch) {
+  background-image:var(--halcyon-sheen);border-color:var(--glass-border);color:var(--ink);-webkit-text-fill-color:currentColor !important;
+ }
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.ui-button--default,.auth-page-submit) {background-color:var(--cobalt) !important;color:var(--accent-contrast) !important;border-color:var(--cobalt) !important;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] .ui-button--destructive {background-color:#542735;color:#ffdae2;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] button:not([style*="background"]):not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *):hover:not(:disabled) {border-color:#7bafc6;box-shadow:inset 0 1px 0 #dbfaff24;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(button,a,input,textarea,select,[tabindex]):focus-visible {outline-color:var(--cobalt);}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is([role="option"][aria-selected="true"],.estimating-toolbar-tabs button[aria-selected="true"],.markup-workspace-tabs button[aria-selected="true"],.ew-tab[aria-selected="true"]) {background:var(--tint-select) !important;color:#b4f1f3 !important;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.theme-select-options,.tool-menu-popover,.tool-menu-panel,.tm-menu,[role="tooltip"]) {background-color:#142138;border-color:var(--glass-border);color:var(--ink);box-shadow:var(--glass-shadow);}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.ui-table-head,.project-calendar-weekday,.ew-table th) {background:#182a41;color:var(--ink-muted);}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.ui-table-cell,.project-calendar-day,.ew-table td) {border-color:var(--glass-border);}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.calendar-editor,.calendar-settings,.calendar-event-details) {background:var(--halcyon-pane);color:var(--ink);border-color:var(--glass-border);}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.theme-select-options,.tool-menu-popover,.tool-menu-panel,.tm-menu,.ew-sidebar,.fence3d-settings,.material-list-scroll,.project-calendar-scroll) {scrollbar-color:#456079 #0e1424;}
+ @media (prefers-reduced-motion:reduce) {
+  :root:root:root:root:root[data-theme="halcyon-glass"] :is(.theme-select-options,.ui-button,.app-toast,.auth-page-card) {animation:none !important;transition:none !important;}
+ }
+ :root:root:root:root:root[data-theme="halcyon-glass"] body :is(.tool-menu-popover,[role="menu"],[role="listbox"]){background:var(--halcyon-pane) !important;color:var(--ink) !important;border-color:var(--glass-border) !important;box-shadow:var(--glass-shadow) !important;color-scheme:dark;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] body :is(.dropdown-action,[role="menuitem"],[role="option"]){color:var(--ink) !important;-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] body :is(.dropdown-action,[role="menuitem"],[role="option"]):is(:hover,:focus-visible){background:var(--tint-select) !important;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] body [role="option"][aria-selected="true"]{background:var(--tint-select) !important;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] body select{color-scheme:dark;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.wb-title,.wb-title span,.wb-resolution,.wb-header-utilities,.estimating-toolbar-account){color:var(--ink);}
+
+ :root:root:root:root:root[data-theme="halcyon-glass"] button:not(:where(.material-list-paper,.estimate-paper,.estimate-paper-page,.wb-preview,.wb-note,.sow-panel) *){-webkit-text-fill-color:currentColor !important;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.estimating-toolbar .sheet-tab-icon,.toolbar-visibility-toggle,.wb-toolbar-reveal){color:var(--ink) !important;}
+ :root:root:root:root:root[data-theme="halcyon-glass"] :is(.toolbar-visibility-toggle,.wb-toolbar-reveal){background:var(--halcyon-pane) !important;}
+
+}

@@ -779,3 +779,6 @@ Cloudflare hosting is configured for estimating.studio and www.estimating.studio
 
 
 App branding is ESTIMATING across authentication, workspace/Whiteboard headers, browser tabs, installed web-app metadata and native display names.
+
+
+Added independently selectable White Glass appearance with monochrome controls, saved theme selection, and lightweight frosted menus.
