@@ -14,3 +14,11 @@ Styles are screen-only and scoped by data-theme. High specificity is intentional
 Local browser: all four theme choices switch and persist; White Glass survives reload. Appearance dropdown and actual material-list editor were visually inspected. Screenshots: web/output/playwright/white-glass-selector.png and white-glass-materials.png. Existing Halcyon screenshots are in the same output directory. Full check includes TypeScript, ESLint, tests and branding-validated production build. Two focused tests cover theme registration, monochrome literals, absence of renderer color filters and prepaint restore for all choices. Existing React Router future warnings and pre-existing lint/chunk-size warnings remain.
 
 Authenticated Calendar/Email workflows and native app restarts were not exercised. No changes were made to their integration logic. The marketing website is outside deployment scope.
+
+## Release evidence
+
+All 1,636 tests passed in the complete check, with no TypeScript or lint errors; existing warnings remain. One prior run encountered an intermittent Drive save-deduplication assertion; its isolated 20-test suite and the full rerun passed without changes to Drive code. SHA-256 checks confirm all ten protected baseline files (existing theme styles, entrypoint, Whiteboard, Calendar, Email, brand icons, and fence layout) are unchanged.
+
+Additional local screenshots cover Whiteboard, Calendar, signed-out Email, and 3D controls. No browser page errors occurred. Calendar palette overrides apply to chrome/date navigation only; event colors remain application data. Active 3D controls use neutral backgrounds and readable dark text. The 3D fixture was in Exclude mode; modeled-fence behavior was not revalidated.
+
+Local theme commit: 41f2e9a (followed by the contrast polish commit). GitHub push was not performed: automatic approval review rejected the combined commit/push command. Cloudflare deployment proceeds independently using the configured app worker. Production version identifiers are provided in the chat release result.

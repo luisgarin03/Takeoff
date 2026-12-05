@@ -102,4 +102,7 @@
  :root:root:root:root:root[data-theme="white-glass"] .color-bends-background {visibility:hidden;}
  :root:root:root:root:root[data-theme="white-glass"] body .ui-button.ui-button--default {background:#444 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;}
  :root:root:root:root:root[data-theme="white-glass"] :is(.material-list-toolbar,.material-list-toolbar label,.material-list-toolbar output,.project-materials-toolbar){color:var(--ink) !important;-webkit-text-fill-color:currentColor !important;}
+
+ :root:root:root:root:root[data-theme="white-glass"] {--fc-monarch-primary:#444;--fc-monarch-primary-foreground:#fff;--fc-monarch-primary-over:#555;--fc-monarch-primary-down:#333;--fc-monarch-secondary:#ddd;--fc-monarch-secondary-foreground:#222;--fc-monarch-secondary-over:#ccc;--fc-monarch-secondary-down:#bbb;--fc-monarch-tertiary:#444;--fc-monarch-tertiary-foreground:#fff;--fc-monarch-tertiary-over:#555;--fc-monarch-tertiary-down:#333;}
+ :root:root:root:root:root[data-theme="white-glass"] .fence3d button[aria-pressed="true"]:not([style*="background"]){background:#ddd !important;color:#222 !important;-webkit-text-fill-color:#222 !important;}
 }
