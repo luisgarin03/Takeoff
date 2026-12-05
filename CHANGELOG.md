@@ -785,3 +785,6 @@ Added independently selectable White Glass appearance with monochrome controls, 
 
 
 Extended the desktop 3D viewport behind glass-theme settings with readable frosted controls; preserves the single renderer and compact-screen layout.
+
+
+Fixed glass-theme contrast in nested tool-menu labels/icons, canvas zoom controls, primary actions, authentication, Calendar, material-list controls, and estimate editor chrome.

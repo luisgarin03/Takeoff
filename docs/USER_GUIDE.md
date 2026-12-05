@@ -1356,3 +1356,6 @@ Choose White Glass in Appearance → App theme for white translucent panels and 
 
 
 In Halcyon Glass and White Glass, desktop 3D settings overlay the live viewport. Collapse settings to reveal more of the scene. On smaller screens, settings retain their stacked layout.
+
+
+Halcyon Glass uses white text on dark interface surfaces. White Glass uses dark text on pale surfaces and white text on dark selected controls. Printed document pages and condition/markup palettes retain their original colors.

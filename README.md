@@ -386,3 +386,6 @@ White Glass is available in Appearance → App theme. It uses neutral white glas
 
 
 Glass themes show the live 3D scene behind the translucent desktop settings panel.
+
+
+Glass themes include explicit text contrast for nested tool menus, navigation controls, Calendar, authentication, and document-editor chrome.
