@@ -398,3 +398,6 @@ Appearance now includes independent Light Glass and Dark Glass themes adapted fr
 
 
 Glass toolbar backgrounds are clipped to their rounded outline while dropdown menus remain portaled outside.
+
+
+Glass top toolbars use a 96% opaque tint with an inset 2px white outline for improved plan-background readability.

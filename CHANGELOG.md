@@ -797,3 +797,6 @@ Added separate Light Glass and Dark Glass themes with source-derived Glassy UI p
 
 
 Fixed rectangular header blur bleeding outside glass toolbar corners; retained portaled dropdowns and rounded expanded panels.
+
+
+Increased glass top-toolbar opacity to 96% and added a 2px white outline without changing toolbar dimensions or corner clipping.

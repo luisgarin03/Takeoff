@@ -1368,3 +1368,6 @@ Choose Light Glass or Dark Glass in Appearance → App theme for the Glassy UI r
 
 
 Glass toolbar corners now clip their inner header layer. Opening Sheets or Takeoff uses rounded panel corners, and dropdown menus remain free to extend outside the toolbar.
+
+
+In the glass themes, the top toolbar has a stronger 96% opaque tint and a 2px white outline. Its rounded shape, overall dimensions and dropdown behavior are preserved.

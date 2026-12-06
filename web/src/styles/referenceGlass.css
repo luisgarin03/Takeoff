@@ -285,4 +285,11 @@
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:is([data-theme="light-glass"],[data-theme="dark-glass"],[data-theme="white-glass"],[data-theme="halcyon-glass"]) body .estimating-toolbar {overflow:hidden;overflow:clip;background-clip:padding-box;}
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:is([data-theme="light-glass"],[data-theme="dark-glass"],[data-theme="white-glass"],[data-theme="halcyon-glass"]) body .estimating-toolbar-header {border-radius:inherit;background:transparent !important;backdrop-filter:none !important;-webkit-backdrop-filter:none !important;}
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:is([data-theme="light-glass"],[data-theme="dark-glass"],[data-theme="white-glass"],[data-theme="halcyon-glass"]) body .estimating-toolbar:has(> .estimating-toolbar-panel:not([hidden])) {border-radius:24px !important;}
+
+/* Stronger toolbar tint keeps plans from competing with toolbar labels. */
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root[data-theme="light-glass"] {--toolbar-solid-glass:rgba(250,249,247,.96);}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root[data-theme="dark-glass"] {--toolbar-solid-glass:rgba(28,28,30,.96);}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root[data-theme="white-glass"] {--toolbar-solid-glass:rgba(255,255,255,.96);}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root[data-theme="halcyon-glass"] {--toolbar-solid-glass:rgba(17,28,48,.96);}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:is([data-theme="light-glass"],[data-theme="dark-glass"],[data-theme="white-glass"],[data-theme="halcyon-glass"]) body .estimating-toolbar {background:linear-gradient(145deg,#ffffff0f,transparent 60%),var(--toolbar-solid-glass) !important;outline:2px solid #fff !important;outline-offset:-2px;}
 }
